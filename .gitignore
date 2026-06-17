@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Models / weights (downloaded, not committed)
+*.pt
+*.pth
+*.onnx
+*.ckpt
+weights/
+models/checkpoints/
+
+# Media (source videos and generated clips are not committed)
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.m4v
+data/
+clips/
+output/
+
+# Secrets / config
+.env
+.env.*
+*.local
+
+# Node / web UI
+node_modules/
+dist/
+build/
+.next/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
