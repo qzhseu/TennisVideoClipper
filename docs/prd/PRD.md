@@ -7,7 +7,7 @@
 ## Problem Statement
 
 I record my tennis matches on a fixed camera that captures the whole court. A single
-recording is a long, continuous video (often an hour or more) in which the actual
+recording is a long, continuous video (often 30 minutes or more) in which the actual
 rallies — the parts I care about — are a minority of the runtime. The rest is dead
 time: walking back to the baseline, picking up balls, toweling off, pauses between
 points and games.
@@ -114,6 +114,10 @@ swappable to a cloud GPU later.
 - **Persistence:** a project/library store holding source-video records, clip records
   (boundaries, source reference), tags, and notes. Clips are addressable and
   re-taggable; boundaries are editable post-detection.
+- **Web UI stack:** **React + Vite + TypeScript**, built as a single-page app that is
+  a thin client of the Python API. No Next.js/SSR — a Node server would duplicate the
+  Python backend for no benefit in a single-user tool. TypeScript is used so the API
+  contract is typed and shared cleanly with the future iOS client.
 
 ### Detection engine (CV owns timing)
 

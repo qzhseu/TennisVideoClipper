@@ -20,7 +20,8 @@ between points). This tool:
 ## Architecture
 
 Client/server from day one. A Python backend does all processing and exposes an HTTP
-API; a web UI (v1) and a future native iOS app are both thin clients of that API.
+API; a web UI (v1, **React + Vite + TypeScript**) and a future native iOS app are both
+thin clients of that API.
 
 ```
 Python backend (Mac now, swappable to cloud GPU)
